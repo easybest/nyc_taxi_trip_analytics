@@ -1,0 +1,16 @@
+[project]
+name = "nyc-taxi-trip-analytics"
+version = "0.1.0"
+description = "Comprehensive analysis of NYC taxi trip data to identify urban mobility patterns, seasonal trends, and fare drivers."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=1.2",
+    "rich>=13.0",
+    "requests>=2.31",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+    "numpy>=1.26",
+    "geopandas>=0.14",
+    "pandas>=2.0",
+]
